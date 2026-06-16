@@ -1,0 +1,20 @@
+{
+  "name": "repo-activity-report",
+  "version": "1.0.0",
+  "description": "Generates a repository activity report",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build src/index.js -o dist",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": ["github-action", "activity", "report"],
+  "author": "ollieb89",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.0"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.1"
+  }
+}
